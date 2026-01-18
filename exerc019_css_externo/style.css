@@ -1,0 +1,29 @@
+    /*Regra para caracteres especiais*/
+
+    @charset "UTF-8"; /*Nao e obrigatorio*/
+
+    body {
+     background-color: aquamarine; 
+       font-family: Arial, Helvetica, sans-serif; 
+       font-size: 20px;
+    }
+    h1 {
+      color: navy;
+      text-align: center;
+      font-size: 2em;
+      background-color: goldenrod;
+    }
+
+    h2{
+        font-size: 1.7em;
+    }
+
+      .h2{
+        font-size: 1.7em;
+        text-align: center;
+    }
+    p {
+      color: #333;
+      text-align: justify;
+      font-size: 0.9em;
+    }

@@ -1,0 +1,59 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Colocando Áudio no Site</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Colocando Áudio no Site</h1>
+    <hr>
+    <p>Para colocar áudio no seu site com HTML5, use a tag &lt;audio&gt; com o atributo controls para o player e a tag &lt;source&gt; para indicar o arquivo (ex: src="meu_audio.mp3" e type="audio/mpeg"), o que permite múltiplos formatos e exibe os controles de reprodução, como play/pause e volume. </p>
+<hr>
+<h2>Exemplo básico</h2>
+<audio controls>
+  <source src="caminho/para/seu_audio.mp3" type="audio/mpeg">
+  <source src="caminho/para/seu_audio.ogg" type="audio/ogg">
+  Seu navegador não suporta o elemento de áudio.
+</audio>
+<h3>Explicação dos atributos e tags:</h3>
+<ul><li>&lt;audio&gt;: A tag principal que envolve o player de áudio.
+<li>controls: Adiciona os controles padrão (play, pause, volume, barra de progresso).</li></li>
+<li>&lt;source&gt;: Permite especificar múltiplos formatos de áudio (MP3, OGG, WAV) para garantir compatibilidade com diferentes navegadores, colocando o arquivo mais comum primeiro.</li>
+<li>src: O caminho para o seu arquivo de áudio.</li>
+<li>type: O tipo MIME do arquivo de áudio (ex: audio/mpeg para MP3, audio/ogg para OGG).</li>
+<li>Texto de Fallback: A mensagem entre &lt;audio&gt; e &lt;/audio&gt; será exibida se o navegador não suportar a tag &lt;audio&gt;. </li></ul>
+
+<h3>Atributos adicionais úteis:</h3>
+<ul><li>autoplay: Inicia a reprodução automaticamente (pode ser bloqueado por alguns navegadores).</li>
+<li>loop: Faz o áudio repetir infinitamente.</li>
+<li>muted: Inicia o áudio mudo.</li></ul> 
+<h3>Formatos de Áudio Recomendados</h3>
+<ul><li>MP3: ( audio/mpeg ) Popular e com boa compatibilidade. </li>
+ <li>OGG: ( audio/ogg ) Óptimo para navegadores que não suportam MP3. </li></ul>
+
+ <p>Crie uma pasta com o nome de audio e adicione uma música. Tenha muito cuidado com os direitos autoriais. Isso para mídias, textos, etc.</p>
+ <p>Exemplo 1 - A forma mais simples</p>
+ <audio controls src="midia/audio/4-non-blondes-what-s-up-official-music-video-128-ytshorts.savetube.me.mp3" autoplay></audio>
+
+ <p>Exemplo 2 - Forma mais Completa e Compatível com Todos os Navegadores</p>
+
+ <audio preload="metadata" controls>
+     <!--1º vai tentar carregar esse formato (.mp3), se nao conseguir,-->
+    <source src="midia/audio/4-non-blondes-what-s-up-official-music-video-128-ytshorts.savetube.me.mp3" type="audio/mpeg">
+    <!--vai tentar carregar esse formato, se nao conseguir,-->
+    <source src="midia/audio/4-non-blondes-what-s-up-official-music-video-128-ytshorts.savetube.me.ogg" type="audio/ogg">
+    <!--Cuidado com os arquivos wav porque são muito pesados-->
+    <!--vai tentar carregar esse formato, se nao conseguir,-->
+    <source src="midia/audio/4-non-blondes-what-s-up-official-music-video-128-ytshorts.savetube.me.wav" type="audio/wav">
+    <!--vai disponibilizar para o download-->
+    <p>Infelizmente, o seu navegador não consegue reproduzir áudio. <a href="midia/audio/4-non-blondes-what-s-up-official-music-video-128-ytshorts.savetube.me.mp3">Clique aqui para baixar a música (Arquivo .pm3).</a></p>
+
+ </audio>
+</body>
+</html>
+
+
+

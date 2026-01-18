@@ -1,0 +1,112 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Incorporando Vídeos em Sites HTML5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+    <style>
+      table{
+    width: 100%;
+    border-collapse: collapse; /*Deixar uma border simple*/
+}
+
+th{
+    background-color: #30D5C8 ;
+    color: #331f19;
+    padding: 1rem;
+}
+
+td{
+    color: #331f19;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td{
+    text-align: left;
+    background-color: #331f19;
+    color: #F4F0EA;
+}
+    </style>
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+</head>
+<body>
+    <h1>Incorporando Vídeos em Sites HTML5</h1>
+    <hr>
+    <p>A incorporação de vídeos externos em HTML5 em 2025 é realizada principalmente através de dois métodos, dependendo da origem do conteúdo:</p>
+<h2>1. Utilizando a Tag &lt;iframe&gt; (Plataformas Externas) </h2>
+<p>Este é o método padrão para vídeos hospedados em serviços como YouTube ou Vimeo. Ele permite que o vídeo seja reproduzido no seu site consumindo a largura de banda da plataforma original.</p> 
+<ul><li>Como obter: Acesse o vídeo na plataforma, clique em Compartilhar > Incorporar e copie o código gerado.</li>
+<li>Incorporando Vídeo do Youtube:</li></ul>
+
+<iframe width="560" height="360" src="https://www.youtube.com/embed/jPWsBuiy1rE?si=4ur1MT2PDMXBMVf8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<hr>
+<h3>Incorporando Vídeo do Vimeo</h3>
+
+<p>Para incorporar vídeos do Vimeo em HTML5, você usa o código &lt;iframe&gt; gerado pelo Vimeo, que é responsivo por padrão, copiando-o da página de compartilhamento do vídeo (botão "Compartilhar" > "Embed") e colando-o no seu código HTML, permitindo personalização de tamanho, reprodução (autoplay, mute) e privacidade através das configurações do Vimeo.</p>
+
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/154268534?h=7c08ab3cfb" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+<ul><li>Vantagem: Facilidade de uso e compatibilidade com recursos avançados de segurança e redimensionamento responsivo. </li></ul>
+
+<h2>2. Utilizando a Tag &lt;video&gt; (Arquivos Próprios/Directos, já visto anteriormente) </h2>
+
+<p>Ideal para vídeos hospedados no seu próprio servidor ou via links diretos de arquivos (MP4, WebM).</p> 
+<ul><li>Principais Atributos:</li>
+<ul><li>controls: Exibe botões de play, pause e volume.</li>
+<li>autoplay: Inicia o vídeo automaticamente (geralmente requer muted para funcionar em navegadores modernos).</li>
+<li>poster: Define uma imagem de capa antes do vídeo iniciar.</li></ul>
+<hr>
+<li>Exemplo básico:</li></ul>
+
+<video width="560" height="360" controls poster="imagens/capa.jpg">
+  <source src="midia/video/4-NonBlondes-What.mp4" type="video/mp4">
+  Seu navegador não suporta a tag de vídeo.
+</video>
+
+ <p><b>Obs.:</b> Tenha muito cuidado com os direitos autoriais. Isso para mídias (imagens, vídeos e áudios - músicas), textos, etc.</p>
+
+ <h2>Diferenças Principais</h2>
+
+<table border="1">
+                    <thead>
+                        <tr>
+                            <th>Recurso</th>
+   <th>Tags &lt;iframe&gt;&lt;/iframe&gt;</th>
+    <th>Tags &lt;video&gt;&lt;/video&gt;</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                          <tr>
+      <td>Origem</td>
+      <td>Terceiros (Youtube, Vimeo)</td>
+      <td>Servidor próprio ou link directo</td>
+    </tr>
+
+     <tr>
+      <td>Consumo de banda</td>
+      <td>Externo (não gasta seus dados)</td>
+      <td>Interno (consome sua hospedagem)</td>
+    </tr>
+
+      <tr>
+      <td>Customização</td>
+      <td>Limitada pelo servidor</td>
+      <td>Total via CSS/JS</td>
+    </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Para melhores resultados em dispositivos móveis, recomenda-se envolver o código de incorporação em um contêiner CSS responsivo para garantir que o vídeo se ajuste a diferentes tamanhos de tela.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+ 
+</body>
+</html>
+
+
+

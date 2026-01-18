@@ -1,0 +1,235 @@
+Todas as configurações visuais dos elementos HTML são realizadas pela linguagem CSS. Agrupamos todas as declarações CSS de um mesmo elemento dentro de um(a):?
+Todas as declarações CSS de um mesmo elemento são agrupadas dentro de um(a) bloco de declaração.
+Em termos técnicos:
+O seletor indica qual elemento HTML será estilizado.
+O bloco de declaração é o espaço delimitado por chaves { }, onde ficam as regras.
+Cada regra dentro desse bloco é composta por uma propriedade e um valor.
+Exemplo:
+css
+h1 { /* Início do bloco de declaração */
+    color: blue;
+    font-size: 20px;
+} /* Fim do bloco de declaração */
+Use o código com cuidado.
+
+Você pode encontrar guias detalhados sobre a sintaxe no W3Schools CSS Tutorial ou na Documentação da MDN.
+
+
+
+Todo e qualquer ponto conectado à Internet recebe um identificador, que se chama “endereço IP”. Na versão IPv4, um endereço possui _____ bits, já a versão IPv6 necessita de _____ bits para identificar um ponto.?
+Na versão IPv4, um endereço possui 32 bits, enquanto a versão IPv6 necessita de 128 bits para identificar um ponto. 
+Comparativo de Endereçamento (2025)
+IPv4 (32 bits): Utiliza uma notação decimal dividida em quatro octetos (ex: 192.168.0.1), permitindo aproximadamente 4,3 bilhões de endereços únicos.
+IPv6 (128 bits): Utiliza notação hexadecimal dividida em oito grupos de 16 bits (ex: 2001:0db8:85a3:0000:0000:8a2e:0370:7334), suportando cerca de 340 undecilhões de endereços. 
+Essa expansão foi necessária devido ao esgotamento dos endereços IPv4 frente ao crescimento global de dispositivos conectados à internet e à Internet das Coisas (IoT). Para mais detalhes técnicos, você pode consultar o guia oficial da IBM sobre formatos IPv6 ou as comparações da AWS sobre protocolos. 
+
+
+
+
+undefined
+undefined
+undefined
+8 sites
+Calculadora de sub-rede IP - IPTP Networks
+O IPv4 é um endereço de 32 bits, enquanto o IPv6 é de 128 bits.
+
+IPTP Networks
+IPv4 vs. IPv6: What is the difference and which is better?
+20/02/2025 — What is the difference between IPv4 and IPv6? IPv4 uses 32-bit addresses, supporting about 4.3 billion unique addresses,
+
+Cherry Servers
+
+IPv4 de 32 bits e IPv6 de 128 bits
+25/08/2021 — especificamente pessoal sobre diferentes versões do chamado endereçamento IP a gente já estudou. aqui sobre o significad...
+
+
+YouTube·Dicionário de Informática
+
+3:33
+Mostrar tudo
+Qual das frases a seguir é a única tecnicamente CORRETA de se falar?
+
+ “Eu programo em linguagem HTML”
+ “Eu programo em linguagem CSS”
+ “Eu programo em linguagem JavaScript”
+ “Eu programo em linguagem VSCode”
+A frase tecnicamente CORRETA é: “Eu programo em linguagem JavaScript”.
+Justificativa técnica:
+JavaScript: É uma linguagem de programação real, pois possui lógica, estruturas de controle (if/else, loops), variáveis e funções para processar dados.
+HTML: Não é uma linguagem de programação, mas sim uma linguagem de marcação (HyperText Markup Language) usada para estruturar o conteúdo da página.
+CSS: Não é uma linguagem de programação, mas sim uma linguagem de estilos (Cascading Style Sheets) usada para definir a aparência visual.
+VSCode: Não é uma linguagem, mas sim um editor de código (IDE/Ambiente de Desenvolvimento) desenvolvido pela Microsoft.
+Para aprofundar seus conhecimentos sobre o papel de cada tecnologia no desenvolvimento web, você pode consultar o guia para iniciantes da MDN Web Docs.
+
+
+
+Qual é a tag de um documento HTML adicionada pra manter a compatibilidade com os caracteres acentuados, muito comuns na língua Portuguesa?
+
+ <html lang=“pt-br”>
+ <meta charset=“UTF-8”>
+ <body lang=“br”>
+ <head charset=“UTF-8”>
+A tag correta para garantir a exibição de caracteres acentuados é:
+<meta charset="UTF-8">
+Explicação:
+meta charset="UTF-8": Esta é a tag de codificação de caracteres que instrui o navegador a utilizar o padrão Unicode (UTF-8). Este padrão inclui todos os caracteres e símbolos necessários para a língua portuguesa, como o til (~), cedilha (ç) e acentos agudo (´) e circunflexo (^).
+html lang="pt-br": Embora importante, esta tag serve apenas para indicar ao navegador e aos motores de busca qual é o idioma principal da página (Português do Brasil), auxiliando em acessibilidade e SEO, mas não resolve problemas de exibição de caracteres.
+Outras opções: As opções <body lang="br"> e <head charset="UTF-8"> estão tecnicamente incorretas segundo os padrões do HTML5. 
+Para manter seu código profissional em 2025, insira sempre a tag <meta charset="UTF-8"> dentro da seção <head> do seu documento. Você pode aprender mais sobre boas práticas de codificação no MDN Web Docs. 
+
+
+
+
+undefined
+undefined
+undefined
+7 sites
+What is the purpose of the tag in the
+06/08/2023 — It is backward compatible with ASCII, which means that ASCII characters can be represented using a single byte in UTF-8.
+
+eitca.org
+Significado Meta,Charset, UTF-8 | JavaScript e HTML - Alura
+14/09/2020 — O charset UTF-8 é o que usamos na web atual e faz parte de um padrão chamado Unicode. A ideia é que com ele possamos rep...
+
+Alura
+Como corrigir erros de acentuação em códigos HTML, PHP ou JavaScript
+02/03/2017 — A forma mais correta e atual é avisar ao navegador qual a codificação que o arquivo utiliza, para isso basta apenas inse...
+
+Viva o Linux
+Mostrar tudo
+Para indicar que um determinado documento HTML está escrito na versão mais recente da linguagem, devemos adicionar a seguinte instrução:
+
+ <html lang=“version5”>
+ <title>HTML5</title>
+ <meta name=“lang” type=“html5”>
+ <!DOCTYPE html>
+Para indicar que um documento HTML está na versão mais recente (HTML5), a instrução correta é:
+<!DOCTYPE html>
+Por que esta é a opção correta?
+Declaração Simplificada: Nas versões anteriores (como o HTML 4.01), o DOCTYPE era longo e complexo. No HTML5, ele foi simplificado para apenas <!DOCTYPE html> para ser fácil de lembrar e garantir que o navegador renderize a página no "modo padrão" (standards mode). [1]
+Posicionamento: Esta deve ser sempre a primeira linha de código do seu arquivo, vindo antes mesmo da tag <html>. [2]
+As outras opções estão incorretas:
+<html lang="version5"> define o idioma da página, não a versão da linguagem.
+<title>HTML5</title> define apenas o título que aparece na aba do navegador.
+<meta name="lang" type="html5"> não é uma instrução válida para definição de versão.
+Para garantir que seus projetos em 2025 sigam os padrões da W3C, consulte sempre a documentação oficial da MDN sobre o Doctype.
+
+
+
+Em qual período Histórico da humanidade a Internet surgiu?
+
+ Durante a 2a Guerra Mundial
+ Durante a Guerra dos 100 anos
+ Durante a Guerra Fria
+ Durante a Guerra do Golfo
+A Internet surgiu Durante a Guerra Fria. 
+Explanation
+A precursora da Internet foi a ARPANET, uma rede de computadores financiada pela Agência de Projetos de Pesquisa Avançada (ARPA) do Departamento de Defesa dos Estados Unidos [1].
+O principal objetivo inicial era criar uma rede de comunicação que pudesse sobreviver a um ataque nuclear, uma preocupação central durante o período de tensão geopolítica entre os EUA e a União Soviética [1]. 
+Why other options are incorrect
+A 2a Guerra Mundial ocorreu antes do desenvolvimento da tecnologia de computadores necessária para a criação da Internet.
+A Guerra dos 100 anos ocorreu na Idade Média, séculos antes do advento da tecnologia moderna.
+A Guerra do Golfo ocorreu décadas depois da criação inicial da ARPANET e do desenvolvimento dos protocolos TCP/IP que formaram a base da Internet moderna [1]. 
+
+
+
+
+
+
+
+5 sites
+Quiz: 01 - História da Internet - gestão e organização dos ...
+Em qual período Histórico da humanidade a Internet surgiu? ADurante a Guerra do Golfo BDurante a Guerra dos 100 anos. CDurante a G...
+
+Studocu Global
+Dia Mundial da Internet: Como a rede revolucionou o Ensino? - Estacio
+A origem da internet remonta aos anos 1960, quando a Advanced Research Projects Agency Network (ARPANET), criada pelo Departamento...
+
+Estácio
+
+Os avanços tecnológicos de EUA e URSS durante a Guerra Fria
+31/03/2024 — Os avanços tecnológicos de EUA ( Estados Unidos ) e URSS durante a Guerra Fria Vale a pena assistir a nova série da Netf...
+
+Paulo Gala / Economia & Finanças
+
+Mostrar tudo
+Atualmente, na maioria das transmissões feitas mundialmente pela Internet, por onde a maior quantidade de sinais vai passar?
+
+ Por baixo d’água, em cabos submarinos
+ Por sinais de satélite, partindo de antenas
+ Por antenas de comunicação via celular
+ Por cabos enterrados nos continentes
+Atualmente, a maior quantidade de sinais da Internet mundial passa por baixo d’água, em cabos submarinos. 
+Por que esta é a infraestrutura principal (Dados de 2025):
+Espinha Dorsal Global: Aproximadamente 99% de todo o tráfego internacional de dados (e-mails, redes sociais, streaming, transações financeiras) é transportado por uma rede de mais de 500 cabos submarinos de fibra óptica.
+Capacidade e Velocidade: Os cabos submarinos são preferidos em relação aos satélites por oferecerem velocidades muito maiores, menor latência e serem significativamente mais baratos para transmissões de grandes volumes de dados entre continentes.
+Extensão: No início de 2025, estima-se que existam cerca de 1,6 milhão de quilômetros desses cabos cruzando os oceanos.
+Exemplo no Brasil: No país, cerca de 90% do tráfego internacional depende dessa infraestrutura, com cidades como Fortaleza servindo como pontos estratégicos de conexão com a Europa, África e Estados Unidos. 
+Embora o uso de satélites (como a Starlink) e redes móveis (4G/5G) tenha crescido para fornecer acesso final ao usuário ou conectividade em áreas remotas, a conexão que une os continentes e sustenta a "nuvem" permanece física e subaquática. 
+
+
+
+
+undefined
+undefined
+undefined
+11 sites
+This map shows how undersea cables move internet traffic ...
+23/11/2016 — Alex Gray. Senior Writer, Forum Agenda. Have you ever wondered how internet traffic flies around the world? 99% of it tr...
+
+The World Economic Forum
+
+Visualizing the Internet (2025) - kmcd.dev
+15/06/2025 — Similarly, the map focuses on the intercontinental backbone of submarine cables. It does not show the incredibly dense w...
+
+kmcd.dev
+
+How the Internet Connects Across Countries and Continents
+22/07/2025 — Yes. Over 99% of international internet traffic flows through undersea fiber optic cables. These cables are laid on the ...
+
+WebAsha Technologies
+
+Mostrar tudo
+Quando um sinal está representado em um determinado tipo de onda (codificação) e precisamos transformá-lo em outro tipo, dizemos que estamos realizando uma:
+Quando precisamos transformar um sinal de um tipo de onda ou formato para outro, dizemos que estamos realizando uma modulação (ou conversão, dependendo do contexto).
+No contexto de redes de computadores e internet, o termo mais técnico e comum é:
+Modulação / Demodulação
+Este é o processo realizado pelo Modem (abreviação de Modulador/Demodulador). Ele transforma: 
+Sinais Digitais: (Os dados binários do seu computador: 0 e 1) em...
+Sinais Analógicos: (Ondas que podem viajar por cabos de telefone, rádio ou fibras ópticas) e vice-versa. 
+Outros termos relacionados:
+Transcodificação (Transcoding): Quando se converte um sinal já codificado de um formato digital para outro (muito comum em vídeos).
+Conversão Analógico-Digital (ADC): O processo específico de transformar uma onda contínua (som, luz) em dados numéricos para o computador.
+Para entender como essa tecnologia evoluiu para as altas velocidades de 2025, você pode consultar o guia sobre como funcionam os modems na Cisco.
+
+
+
+
+
+
+3 sites
+Material Didático - IMD
+Desse modo, o sinal que for recebido na faixa de frequência de 0 a 5 KHz será deslocado (demodulado) para a faixa de 50 a 55 KHz, ...
+
+Material Didático - IMD
+
+A comunicação entre computadores, feita por meio de uma linh...
+20/12/2023 — O termo modem é uma contração de modulador-demodulador, que descreve precisamente o papel do dispositivo: ele transforma...
+
+Qconcursos
+Assinale corretamente o dispositivo que é frequentemente usa...
+12/04/2024 — Ele converte sinais digitais de um dispositivo, como um computador, em sinais analógicos que podem ser transmitidos atra...
+
+Qconcursos
+O conjunto de protocolos TCP/IP foi criado por um funcionário da DARPA e um pesquisador da universidade de Stanford. São eles, respectivamente:
+
+ Vint Cerf e Robert Kahn
+ Robert Kahn e Tim Berners-Lee
+ Tim Berners-Lee e Vint Cerf
+ Robert Kahn e Vint Cerf
+Os criadores do conjunto de protocolos TCP/IP foram Robert Kahn e Vint Cerf. 
+A relação correta com suas instituições na época da criação é:
+Robert Kahn: Atuava como funcionário da DARPA (Defense Advanced Research Projects Agency).
+Vint Cerf: Atuava como pesquisador e professor na Universidade de Stanford. 
+Portanto, a alternativa que preenche as lacunas "respectivamente" (Funcionário da DARPA e Pesquisador de Stanford) é:
+Robert Kahn e Vint Cerf 

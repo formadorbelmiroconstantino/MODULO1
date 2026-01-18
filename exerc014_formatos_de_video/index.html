@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Fomatos de Vídeos em Sites HTML5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Fomatos de Vídeos em Sites HTML5</h1>
+    <hr>
+    <p>Os principais formatos de vídeo para HTML5 são MP4 (H.264), WebM (VP8/VP9), OGV e Ogg (Theora), sendo o MP4 o mais popular para compatibilidade ampla, enquanto WebM e Ogg são formatos abertos; é crucial fornecer múltiplas fontes (usando a tag &lt;source&gt;) dentro da tag video para garantir que todos os navegadores reproduzam o vídeo, com fallback para navegadores mais antigos. </p>
+<hr>
+ <p><b>Obs.:</b> Tenha muito cuidado com os direitos autoriais. Isso para mídias, textos, etc.</p>
+ <p>Crie uma subpasta com o nome de video dentro da pasta midia e adicione um vídeo.</p>
+
+ <p>Se o seu cliente solicitar que publique um vídeo dele directamente em seu site, utilize a ferramenta  <a href="https://handbrake.fr/" target="_blank" rel="external">HandBrake</a>, faça o download, instale com nexts.</p>
+ <p>Depois de instalado, ao abrir poderá solicitar para instalar o .NET 8.0 Desktop Runtime (v8.0.22) - Windows x64 Installer! Baixe-o e instale-o.</p>
+
+ <p>Volte a abrir o HandBrake, arraste o seu vídeo na tela aberta e presta atenção as configurações a serem feitas:</p>
+<hr>
+<h3>Ajustando os parâmetros do HandBrake</h3>
+ <p>Para HTML5, o formato ideal no HandBrake é MP4 (H.264) com a opção "Web Optimized" marcada, usando presets como os da categoria "Web" (ex: Fast 1080p30 ou similares para YouTube/Vimeo) para garantir compatibilidade e tamanho de arquivo reduzido, além de áudio AAC estéreo e codecs eficientes. </p>
+<h3>Configurações recomendadas no HandBrake:</h3>
+<ol><li>Formato (Summary Tab): Escolha MP4.</li>
+<li>Otimização: Marque a opção "Web Optimized" para melhor streaming.</li>
+<li>Presets (Predefinições):</li>
+<ol><li>Na secção "Presets", vá em Web e escolha um preset adequado, como YouTube, Vimeo, ou Fast 1080p30 (para boa velocidade e compatibilidade geral).</li>
+<li>Esses presets já configuram o vídeo para ser leve e compatível com navegadores.</li></ol>
+<li>Vídeo (Video Tab):</li>
+<ol><li>Codec de Vídeo: H.264 (x264).</li>
+<li>Qualidade/Taxa de Bits: Ajuste o slider de qualidade (RF) para um valor entre 18-22 para um bom balanço entre tamanho e qualidade, ou use a taxa de bits (Avg Bitrate) para controle fino.</li>
+<li>Frame Rate (FPS): Mantenha o mesmo do original, ou selecione "Same as source" ou um valor como 30fps.</li></ol>
+<li>Áudio (Audio Tab):</li>
+<ol><li>Codec de Áudio: AAC.</li>
+<li>Bitrate: 128 kbps ou 192 kbps (para boa qualidade).</li>
+<li>Canais: Estéreo.</li></ol></ol> 
+
+<p>Depois de configurar, clique em Start Encode, um botão verde para começar a criar a nova versão do vídeo para ficar menor e ainda com qualidade. Atenção ao local que está em Save As, que é a área onde será quadrado o vídeo.</p>
+<p>Terminada a compressão, altere o formato de MP4 para WebM e clique em Start Encode para termos dois ficheiros com formatos diferentes.</p>
+<p>Com isso feito, conseguimos gerar vídeos com formatos diferentes e não seu do seu lado, mas do meu, os dois vídeos ficaram com mais peso do que o original.</p>
+<h2>Exemplo básico</h2>
+ </audio>
+</body>
+</html>
+
+
+

@@ -1,0 +1,264 @@
+O curso online tem 40h
+De forma presencial, faremos 4h por dia útil
+
+Como a internet funciona?
+
+Os computadores só conhecem 0 e 1 por ser um equipamento electrónico. 
+
+Os sinais 0 e 1 são representados por ondas. Esses dois números chamam-se dígitos binários.
+A tecnologia reúno um mínimo de 8 bits que é a porção mín. para representar um dado. Ao conjunto de 8bits chama-se 1byte. 1byte é a informação mínima para representar uma informação.
+Por exemplo ao escrever a letra A no computador, ele vai entender 0100001 que representa um A.
+Pode pesquisar pela tabela de codificação multibytes UTF-8.
+
+Não confundamos os termos MB e Mb. 
+MB (Mega Byte) quando nos referimos à armazenamento. Ex.: A memória do meu PC é de 32GB, 32 Giga Byte.
+Mb (Mega bit)quando nos referimos à transmissão de informação. Ex.: A minha internet é de 1Mb.
+
+Se quiser ver o teu IP público, basta abrir o https://www.iplocation.net/ no navegador.
+Feito isso, abrirá os detalhes do endereço IP.
+
+Se quiser saber o IP de um site como o da ITFocursos, basta escrever o nome de domínio itfocursos.co.ao em IP Location Finder e clicar em IP Lookup. Feito isso, poderá ver o provedor, o país, etc.
+
+
+O que é domínio e hospedagem?
+
+Domínio é um nome único que equivale a um IP também único;
+Normalmente pago anualmente;
+Ao comprar um domínio, será obrigatório escolher um TLDs (Top level domains), existem vários como .com, .co.ao, .edu, .gov, .store, etc.
+Existem dois tipos de TLDs como GTLD  Generic Top-Level Domain (Domínio Genérico de Nível Superior) como .com para instituições comerciais, .gov para governamentais, .edu para educacionais, .store para lijas, etc.)
+e ccTLD (Country Code Top-Level Domanin para representarem países, .co.ao ou .ao são para Angola, .br para o Brasil, .mz para Moçambique)
+Hospedagem é um espaço para armazenar no servidor arquivos
+Normalmente pagos mensalmente dependendo do fornecedor.
+
+URL (Uniform Resource Locator) Localizador de recurso único.
+URL significa Uniform Resource Locator, que em português é Localizador Uniforme de Recursos, sendo essencialmente o endereço único de um recurso na internet, como uma página da web, imagem, vídeo ou arquivo, permitindo que navegadores o encontrem e exibam. É a sequência de caracteres que você digita na barra do navegador para acessar um site ou conteúdo específico, funcionando como um "CEP digital" da web. 
+
+Diferença entre HTML, CSS e JavaScript
+
+HTML, CSS e JavaScript são os três pilares do desenvolvimento web: HTML estrutura o conteúdo (o esqueleto), CSS estiliza a aparência (a roupa/aparência), e JavaScript adiciona interactividade e comportamento dinâmico (os músculos/movimento), trabalhando juntos para criar páginas web funcionais e envolventes. 
+
+1. HTML (HyperText Markup Language): A Estrutura
+
+*Função: Define o conteúdo e a estrutura de uma página, como cabeçalhos, parágrafos, listas, imagens e links, usando tags.
+*Analogia: É o esqueleto do corpo humano ou a estrutura de uma casa. 
+
+2. CSS (Cascading Style Sheets): A Aparência
+
+*Função: Controla a apresentação visual, como cores, fontes, layouts, espaçamentos e animações, tornando a página bonita.
+*Analogia: É a pele, cabelo e roupas que dão forma e beleza ao esqueleto. 
+
+3. JavaScript (JS): O Comportamento
+
+*Função: Adiciona interatividade e dinamismo, permitindo que a página reaja a ações do usuário, com pop-ups, gráficos animados, atualizações em tempo real e validação de formulários.
+*Analogia: São os músculos que dão movimento e permitem que o corpo funcione. 
+
+Como eles trabalham juntos:
+
+1. O HTML cria o conteúdo (ex: um botão).
+2. O CSS o estiliza (ex: define a cor azul e o tamanho do botão).
+3. O JavaScript adiciona funcionalidade (ex: faz o botão mostrar uma mensagem quando clicado). 
+
+HTML e CSS são linguagens de marcação e estilo, respectivamente, que estruturam e estilizam o conteúdo de uma página web, enquanto JavaScript (JS) é a linguagem de programação que adiciona interactividade e comportamento dinâmico, sendo as três a base do desenvolvimento front-end para a web. HTML é o esqueleto (conteúdo), CSS é a aparência (design) e JS são os músculos (acção), trabalhando juntas para sites completos. 
+
+Entendendo o Papel de Cada Uma:
+
+HTML (HyperText Markup Language): Define a estrutura e o conteúdo de uma página web (títulos, parágrafos, imagens, links).
+
+CSS (Cascading Style Sheets): Controla a apresentação visual do HTML (cores, fontes, layouts, espaçamentos).
+
+JavaScript (JS): Adiciona interatividade e dinamismo, permitindo ações como menus que abrem, validação de formulários e animações. 
+
+São Linguagens de Programação?
+
+HTML e CSS: Não são linguagens de programação no sentido estrito, pois não são "Turing Complete" (não conseguem realizar qualquer tarefa computacional) e focam em estruturar e estilizar, não em lógica de programação.
+
+JavaScript: É uma linguagem de programação completa, permitindo lógica, variáveis, funções e manipulação do conteúdo e estilo da página em tempo real. 
+Em resumo, você precisa das três para criar uma página web moderna e funcional: HTML para o conteúdo, CSS para o design e JavaScript para a interactividade.
+
+
+Front-end, Back-end e Full Stack
+
+Front-end é o que o usuário vê e interage (visual, UI/UX), usando HTML, CSS, JavaScript; Back-end é a lógica do servidor, banco de dados e APIs (por trás das cenas), com linguagens como Python, Java, Node.js; e Full-stack é quem domina ambos, construindo a aplicação inteira, do visual à infraestrutura. Desenvolvedores full-stack são generalistas versáteis, entendendo o ciclo completo de uma aplicação web, enquanto especialistas focam em uma área. 
+
+Front-End (Client-side)
+
+Foco: Experiência do usuário (UX) e interface (UI).
+O que faz: Desenvolve o que é visível no navegador: botões, layouts, animações, responsividade.
+Tecnologias: HTML (estrutura), CSS (estilo), JavaScript (interatividade), e frameworks como React, Angular, Vue.
+
+Back-End (Server-side)
+
+Foco: Lógica do servidor, banco de dados, segurança, performance.
+O que faz: Gerencia dados, autenticação, APIs, e a comunicação entre o servidor e o front-end.
+Tecnologias: Python, Java, PHP, Node.js, Ruby, bancos de dados (SQL, NoSQL), APIs REST/GraphQL. 
+
+Client-Side (Lado do Cliente)
+
+Onde executa: No navegador do usuário (Chrome, Firefox, Safari, etc.).
+Função: Lida com a interface do usuário (UI), interatividade, validações simples e renderização visual da página.
+Tecnologias: HTML, CSS, JavaScript (e frameworks como React, Vue).
+Exemplo: Quando você preenche um formulário e um alerta aparece antes mesmo de enviar, é JavaScript no lado do cliente. 
+
+Server-Side (Lado do Servidor)
+
+Onde executa: No servidor (um computador poderoso que hospeda o site).
+Função: Processa a lógica principal, acessa bancos de dados, autentica usuários, realiza cálculos complexos e gera o conteúdo dinâmico que será enviado ao cliente.
+Tecnologias: PHP, Python (Django, Flask), Ruby (Rails), Node.js, C#, Java, etc..
+Exemplo: Quando você faz uma pesquisa no Google, o servidor processa o termo, busca os resultados e os envia de volta ao seu navegador. 
+Como Interagem
+O usuário (cliente) pede uma página (requisição).
+O servidor (server-side) processa, busca dados e monta a página.
+O servidor envia o HTML, CSS e JavaScript (client-side) para o navegador.
+O navegador executa o JavaScript (client-side) para tornar a página interativa, sem precisar voltar ao servidor para cada ação. 
+
+Full-Stack
+
+Foco: Construir e gerenciar a aplicação web completa, do início ao fim.
+O que faz: Atua tanto no visual (front-end) quanto na lógica e dados (back-end), conectando tudo.
+Habilidades: Conhecimento em linguagens front e back, bancos de dados, servidores, DevOps básico. 
+
+Instalação de um plugin no Google Chrom para 
+https://chromewebstore.google.com/?pli=1
+
+Instalando todas as ferramentas
+
+1. Visual Studio Code
+
+Extensões a serem instaladas
+JavaScript and TypeScript Nightly
+PHP Intelephense
+Portuguese (Brazil) Language Pack for Visual Studio Code (Assim que instalar, vai aparecer uma mensagem para reiniciar o Visual Studio Code, assim que o fizer, vai fechar e abrir já traduzido)
+
+Configurações úteis do VSC
+
+No menu Arquivos, Preferências selecione Configurações e pesquise por word wrap (Controla como as linhas devem ser quebradas.),active-o para On. 
+Esse plugin vai permitir que ao escrever as linhas de código, as linhas vão quebrar automaticamente quando chegarem no final.
+
+Pesquise por Size, e altere o font-size de 14 para 20 ou por um valor que achar melhor.
+
+Por último, vá em Arquivos e clique em Salvar automaticamente para permitir salvar os arquivos de forma dinâmica.
+
+1. Seu primeiro código HTML
+Criar as pastas C:\Users\hp\Documents\ITFOCURSOS\CURSO_HTML5_CSS3\MODULO1\exerc001
+Clique com o botão direito por cima da pasta exerc001 e abra com VSC.
+Crie o arquivo index.html e dentro dele, escreva ! e clique em Enter para criar a estrutura base do html.
+
+2. Parágrafos e Quebras
+
+3. Símbolos e Emoji no seu site
+Visite o site https://www.w3schools.com/html/html_emojis.asp para utilizar os hexasdecimais.
+
+4. Você tem o direito de usar qualquer imagem no seu site?
+
+Direitos autoriais de imagens
+
+Pesquise por uma imagem, vá em ferramentas e seleccione  Pesquisa avançada, em direitos de utilização seleccione Licenças comerciais e outras.
+Sugestões de sites: unsplash
+
+Baixar o GIMP a partir do site https://www.gimp.org/downloads/
+GIMP for Windows
+Updated on 2025-10-07: GIMP 3.0.6 installer revision 1
+Fix Windows Server support.
+
+Download GIMP 3.0.6
+for x86, x86_64 and ARM64
+via BitTorrent Download GIMP 3.0.6
+for x86, x86_64 and ARM64
+directly
+
+O GIMP (GNU Image Manipulation Program) serve para criar e editar imagens e fotografias, sendo uma alternativa gratuita e de código aberto ao Photoshop, ideal para retoques, composição de imagens, criação de gráficos (como logotipos e artes para redes sociais), redimensionamento, remoção de fundos, ajustes de cor e aplicação de efeitos visuais, funcionando como um programa de pintura, ferramenta de retoque profissional ou processador de imagens em lote. 
+Principais Usos:
+Retoque Fotográfico: Ajustar exposição, saturação, balanço de branco, remover manchas, clarear dentes ou olhos, restaurar fotos antigas.
+Criação Gráfica: Desenvolver logotipos, ícones, artes para web, capas para redes sociais (Instagram, YouTube).
+Manipulação de Imagens: Combinar várias imagens usando camadas, extrair objetos, remover fundos, cortar e redimensionar.
+Pintura Digital: Usado por artistas para pintura e desenho, com pincéis e ferramentas personalizáveis.
+Automação: Processar múltiplas imagens em lote (batch processing) através de scripts (Script-Fu, Python, etc.) para tarefas repetitivas.
+Conversão de Formatos: Converter arquivos de imagem entre diferentes formatos digitais. 
+Por que usar o GIMP?
+Gratuito e de Código Aberto: Acessível a todos, sem custos de licença.
+Multiplataforma: Disponível para Windows, macOS e Linux.
+Poderoso e Extensível: Possui uma vasta gama de ferramentas e aceita plugins e extensões para adicionar novas funcionalidades.
+
+5. Quais são os formatos para imagens na Web?
+Os formatos mais utilizados para a Web são PNG e JPEG
+
+6. O tamanho das imagens importa para um site?
+O tamho máximo para utilizar uma img num site é de 1.500px de largura
+
+Altere a imagem paisagem para paizagem_full e abra com o GIMP.
+Assim que a abrir, vá em Imagem e seleccione Tamanho da imagem,
+Altere a largura para 1.500, altura 844 e a resolução X e Y para 72 e clique em Alterar tamanho, esse tamanho será para o fundo também pode utilizar o 1.200 de largura.
+Clique em Ficheiro, Exportar como, altere o nome para paizagem_full_1200.jpg, clique em Exportar;
+Abrirá uma janela, informe 70%g para a Qualidade e clique em Exportar.
+Vamos redimensionar a mesma imagem para aparecer nomeio do conteúdo de um site com 650px de largura, 443 de altura e resolução de 50/50 e clique em redimensionar. Exporte como, altere o nome para paizagem_full_650.jpg e mantém a Qualidade em 70%.
+
+Vá onde estão guardadas as imgs, Ver, Detalhes e nota a diferença dos tamanhos das imagens.
+
+Sempre edite deixando a umagem original como backup.
+
+Agora, vamos redimensionar a logo.
+
+Altere a largura da logo para 400px por 100;
+Expartar como e altere o nome para logo_400x100 logo
+Para utilizar no rodapé 200x50
+Ao exportar png não vão aparecer as mesmas propriedade que vimos para a jpeg como Qualidade.g
+Com o css podemos ajustar a proporção da imagem, mas não altera o tamanho da img. E imagens grandes deixam o site lento e os sites lentos não aparecem com facilidade nos motores de busca do Google, caso SEO.
+
+7. A tag img em HTML5
+Baixe uma imagem e guarde em exerc004_tag_img dentro de MODULO1.
+Crie o arquivo index.html dentro de MODULO1/exerc004_tag_img
+Com o cursor dentro de "" do src, clique em CTRL+espaço, vão aparecer a lista dos arquivos, seleccione a imagem html5.
+Abra o arquivo com o browser do google chrom.No alt, escrseva alt="Logo HTML5" para ajudar os motores de busca.
+A minha img ficou muito grande. Vamos utilizar o GIMP para redimensioná-la. Podemos ajustar com css, mas não vai diminuir o tamanho da img.
+
+Abra a logo no GIMP, clique na ferramente de corte, selecione a imagem e pressione Enter. Isso só será feito se houver muita folga entre a imgem e os espaços na lateral;
+Depois disso, edite o tamanho da imagem deixando 300x250, exporte com o nome html5_full_200.
+
+Dentro de exerc004_tag_img, crie uma pasta imagens e corte e cole as logos HTML5 e CSS3:
+<img src="imagens/html5_full_300.png" alt="Logo HTML5" title="Logo do HTM5">
+<hr>
+<p>Logo CSS3</p>
+<img src="imagens/css3_full_a.jpg" alt="">
+
+8.Como mudar o favicon de um site
+
+Favicon (de "favorite icon") é aquele pequeno ícone que aparece na aba do navegador, ao lado do título da página, em listas de favoritos, histórico e até atalhos de celular, servindo como uma miniatura visual da marca ou site para identificação rápida e reforço da identidade visual online, melhorando a experiência do usuário. 
+
+9. Hierarquia de Títulos
+
+10. Semântica na HTML5 é importante
+
+11. Negrito e Itálico do jeito certo
+
+12. Formatações adicionais em HTML
+
+13. Listas OL e UL
+
+14. Links e Âncoras em HTML5
+
+15. Links para download
+
+16. Desafios propostos
+
+17. Imagens Dinâmicas
+Criamos 3 imagens no GIMP com as dimensões 300x300, 700x700 e 1000x1000 e gravamos com os nomes img_p, img_m e img_g, respectivamente.
+18. Imagens que se adaptam sozinhas
+Imagens que se adaptam sozinhas em HTML5 são chamadas de Imagens Responsivas, usando técnicas como a tag <picture> para diferentes resoluções, o atributo srcset para múltiplos arquivos, ou CSS com max-width: 100%; para redimensionar imagens dentro do layout, garantindo que se ajustem a qualquer tamanho de tela (desktop, tablet, celular) para melhor experiência do usuário. 
+
+18. Colocando áudio no seu site
+
+19. Formatos de vídeo para seu site
+
+20. Vídeos em hospedagem própria - Muito Consumo de Banda
+
+21. Incorporação de vídeos externos - Recomendado (Youtube e Vimeo)
+
+22. Desafio: um site com vídeos
+
+23. Estilos CSS inline (dentro do elemento)
+
+24. Estilos CSS interno (Com style no head)
+
+25. Estilos CSS externo (Num arquivo style.css e chamar com link no head)
+
+26. Teste de HTML5 e CSS3

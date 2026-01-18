@@ -1,0 +1,104 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Formatações adicionais em HTML</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Formatações adicionais em HTML</h1>
+    <hr>
+    <p>Formatações adicionais em HTML vão além de negrito e itálico, incluindo tags para subscrito (&lt;sub&gt;) e sobrescrito (&lt;sup&gt;) para fórmulas químicas ou expoentes, marcar (&lt;mark&gt;) para destacar com fundo amarelo, deletar (&lt;del&gt;) com risco e inserir (&lt;ins&gt;) com sublinhado, além de quebra de linha (&lt;br/&gt;), citações (&lt;blockquote&gt;) e tabelas (&lt;table&gt;) para organizar dados, proporcionando estrutura e semântica ao conteúdo. </p>
+<hr>
+    <h2>Formatação de Texto Semântica e Visual</h2>
+    <ul>
+        <li>&lt;sub&gt; e &lt;sup&gt;: Texto subscrito e sobrescrito (ex: \(H_{2}O\), \(x^{2}\)).</li>
+        <li>&lt;mark&gt;: Destaca texto com fundo amarelo (como um marca-texto).</li>
+        <li>&lt;del&gt; e &lt;ins&gt;: Indica texto deletado (riscado) ou inserido (sublinhado).</li>
+        <li>&lt;small&gt;: Texto menor que o padrão, útil para notas de rodapé ou direitos autorais.</li>
+        <li>&lt;blockquote&gt;: Para citações longas, recuando o bloco de texto.</li></ul>
+<hr>
+    <h2>Estrutura e Layout</h2>
+<ul><li>&lt;br/&gt;: Insere uma quebra de linha simples, sem criar um novo parágrafo.</li>
+<li>&lt;p&gt;: Define parágrafos. Use margin-top ou text-indent com CSS para espaçamento extra.</li>
+<li>&lt;table&gt;: Para criar tabelas bidimensionais com linhas (&lt;tr&gt;), células de dados (&lt;td&gt;) e cabeçalhos (&lt;th&gt;).</li> </ul>
+<h3>Exemplos Práticos</h3>
+
+<p>Este é um parágrafo normal.</p>
+<hr>
+<p>Podemos ter um <mark>texto destacado</mark> e uma fórmula como H<sub>2</sub>O.</p>
+<p>Por padrão, a tag &lt;mark&gt; deixa o texto com a cor amarela, mas podemos alterar com css:</p>
+<hr>
+<p>Podemos ter um <mark style="background-color: lightblue;">texto destacado</mark> e uma fórmula como H<sub>2</sub>O.</p>
+<hr>
+<p>Outro exemplo: x<sup>2</sup> + 3<sup>2</sup> = 13 (com sobrescrito).</p>
+<hr>
+<p>Texto <del>removido</del> e <ins>texto adicionado</ins>.</p>
+
+
+<hr>
+
+<p><strong>Uma citação onde adicionei aspas:</strong> <br/> <blockquote>"O conhecimento é poder." - Francis Bacon</blockquote></p>
+<hr>
+
+<p><strong>Uma citação onde não adicionei aspas:</strong> <br/> <q>O conhecimento é poder. - Francis Bacon</q></p>
+<hr>
+<h3>Diferença entre as tags &lt;blockquote&gt; &lt;q&gt;</h3>
+<p>A principal diferença é que &lt;blockquote&gt; é para citações longas (quebra de bloco, recuo, como um parágrafo separado), enquanto &lt;q&gt; é para citações curtas, em linha, no meio do texto, e os navegadores geralmente adicionam aspas automaticamente em ambas, mas o uso correto depende do volume do trecho citado. Ambas são para indicar conteúdo citado de outra fonte e podem usar o atributo cite para a URL da fonte.</p> 
+<strong>&lt;blockquote&gt;</strong>
+<ul><li>Uso: Citações extensas, que formam um novo bloco de conteúdo.</li>
+<li>Aparência: Os navegadores aplicam margens (recuo) e podem mudar a fonte, isolando a citação.</li>
+Exemplo: Marcar um trecho de um livro ou artigo: <br>
+<blockquote>
+  <p>Este é um exemplo de citação longa que ocupa um bloco de texto separado.</p>
+  <cite> <a href="https://www.culturagenial.com/ser-ou-nao-ser-eis-a-questao/" target="_blank">- Fonte da Citação -</a></cite>
+</blockquote>
+ </ul></p>
+
+<strong>&lt;q&gt;</strong>
+<ul><li>Uso: Citações curtas, inline, dentro de uma frase.</li>
+<li>Aparência: Não cria um novo bloco; os navegadores geralmente adicionam aspas automaticamente (''aspas'') ao redor do texto.</li>
+Exemplo: Uma frase curta dita por alguém: <br>
+<p>Como disse Shakespeare, <q>Ser ou não ser</q> é a questão.</p>
+</ul> 
+<strong>Em resumo</strong>
+Use  &lt;blockquote&gt; para blocos de citação.
+Use  &lt;q&gt; para partes em linha de uma frase. 
+
+<hr>
+<h2>Textos pequenos e textos grandes com as tags &lt;small&gt; e &lt;big&gt; (Essa está obsuleta no HTML5)</h2>
+<p>Esse é um <small>texto pequeno</small> e esse é um <big>texto grande com a tag &lt;big&gt; obsuleta</big>.</p>
+<hr>
+
+
+<h2>Formatar Linhas de Código e Citações</h2>
+
+<h3>Código-fonte sem Formatação e Com Preformatação</h3>
+<p>O comando <code>document.getElementById('teste')</code> é escrito em liguagem JavaScript. </p>
+
+<!--O pre serve para deixar a formatacao das linhas de codigo-->
+<pre>
+    <code>
+        num = int(input('Digite um número'))
+        if num % 2 == 0:
+            print(f'O número {num} é PAR')
+        else:
+            print(f'O número {num} é ÍMPAR')
+        print('Fim do programa')
+    </code>
+</pre>
+<hr>
+<h2>Siglas ou Abreviaturas</h2>
+
+<p>Estamso a estudar <abbr title="(HyperText Markup Language 5)">HTML5</abbr>  e <abbr title="(Cascading Style Sheets, Nível 3 (Terceira Versão))">CSS3</abbr> </p>
+
+<h2>Texto Invertido</h2>
+
+<p><bdo dir="rtl">Estamos a aprender HTML5 e CSS3.</bdo></p>
+</body>
+</html>
+
+
+

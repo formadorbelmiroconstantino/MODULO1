@@ -1,0 +1,192 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Listas OL e UL em HTML</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Listas OL e UL em HTML</h1>
+    <hr>
+    <p>Em HTML5, as tags &lt;ul&gt; (Unordered List) e &lt;ol&gt; (Ordered List) são usadas para criar listas, sendo &lt;ul&gt; para listas não ordenadas (com marcadores como círculos ou quadrados) e &lt;ol&gt; para listas ordenadas (com números ou letras por padrão). Ambas as tags contêm itens de lista definidos pela tag &lt;li&gt; (List Item), e é possível aninhar listas (criar sublistas) colocando uma tag &lt;ul&gt; ou &lt;ol&gt; dentro de um &lt;li&gt;.  </p>
+<hr>
+<h2>Listas Ordenadas</h2>
+
+<h3>Instruções para Sair com o seu Carro</h3>
+<ol>
+    <li>
+        Ver o nível de óleo e da água
+    </li>
+    <li>
+        Ligar o carro
+    </li>
+    <li>
+        Deixar atingir 90º
+    </li>
+    <li>Testar o travão</li>
+    <li>Dependendo da posição do carro, informe a velocidade no D ou no R</li>
+    <li>Solta o travão</li>
+    <li>...</li>
+</ol>
+
+<p>Podemos alterar o símbolo da ordem com o uso do atributo type na tag &ltol&gt:;</p>
+<ol type="A">
+    <li>
+        Ver o nível de óleo e da água
+    </li>
+    <li>
+        Ligar o carro
+    </li>
+    <li>
+        Deixar atingir 90º
+    </li>
+    <li>Testar o travão</li>
+    <li>Dependendo da posição do carro, informe a velocidade no D ou no R</li>
+    <li>Solta o travão</li>
+    <li>...</li>
+</ol>
+
+<ol type="i">
+    <li>
+        Ver o nível de óleo e da água
+    </li>
+    <li>
+        Ligar o carro
+    </li>
+    <li>
+        Deixar atingir 90º
+    </li>
+    <li>Testar o travão</li>
+    <li>Dependendo da posição do carro, informe a velocidade no D ou no R</li>
+    <li>Solta o travão</li>
+    <li>...</li>
+</ol>
+
+<h2>Listas Não Ordenadas - Muito Utilizadas para Criarmos os Menus</h2>
+
+<ul>
+    <li>Início</li>
+    <li>Sobre</li>
+    <li>Cursos</li>
+    <li>Pacote de Cursos</li>
+    <li>Promoções</li>
+</ul>
+<p>De igual modo, também podemos alterar o símbolo padrão com o uso do atributo type na tag &ltul&gt:;</p>
+<ul type="square">
+    <li>Início</li>
+    <li>Sobre</li>
+    <li>Cursos</li>
+    <li>Pacote de Cursos</li>
+    <li>Promoções</li>
+</ul>
+
+<ul type="square">
+    <li>Início</li>
+    <li>Sobre</li>
+    <li>Cursos</li>
+    <li>Pacote de Cursos</li>
+    <li>Promoções</li>
+</ul>
+
+<ul type="square">
+    <li>Início</li>
+    <li>Sobre</li>
+    <li>Cursos</li>
+    <li>Pacote de Cursos</li>
+    <li>Promoções</li>
+</ul>
+
+<h2>Aninhamento de Listas (Sublistas) </h2>
+
+<p>Você pode colocar uma lista dentro de outra para criar hierarquias.
+<br>Exemplo: <br></p>
+<ol>
+  <li>Frutas
+    <ul>
+      <li>Maçã</li>
+      <li>Banana</li>
+    </ul>
+  </li>
+  <li>Vegetais</li>
+</ol>
+
+<h3>Atributos para Listas em HTML</h3>
+<p>Em HTML5, os atributos úteis para listas OL (ordenadas) incluem type (para mudar marcadores para números, letras ou algarismos romanos) e start (para definir o ponto de início da numeração), enquanto para UL (não ordenadas), o atributo type é obsoleto, mas o CSS list-style-type é a forma moderna de customizar os marcadores (como círculos, quadrados ou nenhum). Os atributos globais como id, class e style também são úteis para ambas as listas, permitindo estilos e identificação. </p>
+
+<h4>Atributos para &lt;ol&gt; (Lista Ordenada)</h4>
+<ul><li>type: Define o tipo de marcador.</li>
+<ul><li>"1" (padrão): Números arábicos (1, 2, 3...).</li>
+<li>"A": Letras maiúsculas (A, B, C...).</li>
+<li>"a": Letras minúsculas (a, b, c...).</li>
+<li>"I": Algarismos romanos maiúsculos (I, II, III...).</li>
+<li>"i": Algarismos romanos minúsculos (i, ii, iii...).</li></ul>
+<li>start: Especifica o valor inicial da sequência (ex: start="5" para começar em 5). </li>
+</ul>
+<h4>Atributos para &lt;ul&gt; (Lista Não Ordenada)</h4>
+<ul><li>type: Obsoleto no HTML5, mas pode ser usado para estilos legados.</li>
+<li>Melhor Prática (CSS): Use a propriedade CSS list-style-type no elemento ul ou li para controlar o marcador:</li>
+<ul><li>disc (padrão: círculo preenchido)</li>
+<li>circle (círculo vazio)</li>
+<li>square (quadrado preenchido)</li>
+<li>none (sem marcador).</li> </ul> 
+<li>Atributos Globais (para ol, ul, li)</li>
+<ul><li>class: Para aplicar estilos CSS a grupos de listas ou itens específicos.</li>
+<li>id: Para identificar uma lista ou item único.</li>
+<li>style: Para aplicar estilos CSS inline.</li>
+<li>lang: Para especificar o idioma do conteúdo da lista.</ul> </ul> 
+<hr>
+<h5>Minhas Linguagens Favoritas</h5>
+<ol>
+    <li>Antigas</li>
+    <ol type="a">
+        <li>Clipper</li>
+        <li>Visual Basic</li>
+        <li>Fortran</li>
+        <li>Delphi</li>
+    </ol>
+    <li>Novas</li>
+    <ol type="a" start="5"> <!--O start so recebe int e serve para indicar onde queremos que a lista comece, nesse caso, vai comecar pelo e-->
+        <li>PHP</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+    </ol>
+</ol>
+<h2>Verifique suas respostas</h2>
+                <details>
+                        <!--Descriçao que ficara no detalhe-->
+                    <summary>Clique aqui para ver as respostas do quiz</summary>
+                    <ol>
+                        <li>HTML</li>
+                        <ul>
+                            <li>HTML4</li>
+                            <li>HTM5</li>
+                        </ul>
+                        
+                        <li>Domínio</li>
+                        <li>Ab23!kao8Anmd#</li>
+                        <li>1991</li>
+                        <li>Javascript, Java</li>
+                        <li>Arquivo deve ter extensão .html</li>
+                        <li>type</li>
+                        <li>Java</li>
+                    </ol>
+                </details>
+
+                
+<h4>Lista de Definição</h4>
+
+<dl>
+    <dt>HTML</dt>
+    <DD>Linguagem de marcação para a criação do conteúdo de sites.</DD>
+     <dt>CSS</dt>
+    <DD>Linguagem de marcação para a criação do design de sites.</DD>
+     <dt>JavaScript</dt>
+    <DD>Linguagem de programação para a criação da interactividade de sites.</DD>
+</dl>
+</body>
+</html>
+
+
+

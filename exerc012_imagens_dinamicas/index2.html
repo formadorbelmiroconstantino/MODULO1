@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Imagens que se Adaptam Sozinhas</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Imagens que se Adaptam Sozinhas</h1>
+    <hr>
+    <p>Imagens que se adaptam sozinhas em HTML5 são chamadas de Imagens Responsivas, usando técnicas como a tag &lt;picture&gt; para diferentes resoluções, o atributo srcset para múltiplos arquivos, ou CSS com max-width: 100%; para redimensionar imagens dentro do layout, garantindo que se ajustem a qualquer tamanho de tela (desktop, tablet, celular) para melhor experiência do usuário</p>
+<hr>
+    <h2>1. Usando CSS (Método Simples)</h2>
+    <p>Este é o método mais comum para fazer imagens diminuírem (e não aumentarem) em telas menores:</p>
+    <img src="imagem-grande.jpg" alt="Descrição da imagem" style="max-width: 100%; height: auto;">
+<ul><li>max-width: 100%;: A imagem nunca será maior que seu contêiner, mas pode diminuir.</li>
+<li>height: auto;: Mantém a proporção original da imagem.</li></ul> 
+<hr>
+<h2>2. Usando a tag &lt;picture&gt; (Controlo Avançado)</h2>
+<p>Ideal para mostrar imagens diferentes (com cortes ou resoluções diferentes) dependendo da largura da tela:</p>
+
+<picture>
+  <source media="(min-width: 768px)" srcset="imagens/img_p.jpg">
+  <source media="(min-width: 465px)" srcset="imagens/img_m.jpg">
+  <img src="imagens/img_g.jpg" alt="Descrição da imagem">
+</picture>
+<ul><li>O navegador escolhe a primeira <source> que corresponde à largura da tela (viewport).</li>
+<li>A <img src="..."> é o fallback para navegadores que não suportam <picture>. </li></ul>
+<hr>
+<h2>3. Usando o atributo srcset (Diferentes Resoluções)</h2>
+<p>Para fornecer versões diferentes da mesma imagem para diferentes densidades de pixels:</p>
+<img srcset="imagens/img_p.jpg 480w,
+             imagens/img_m.jpg 800w,
+             imagens/img_g.jpg 1200w"
+     sizes="(max-width: 600px) 480px,
+            (max-width: 900px) 800px,
+            1200px"
+     src="imagem-media.jpg" alt="Descrição da imagem">
+
+<ul><li>srcset: Lista as imagens e suas larguras reais (w).</li>
+<li>sizes: Diz ao navegador o tamanho que a imagem ocupará na tela (em breakpoints).</li></ul>
+<h3>Por que usar?</h3>
+<p>Melhora a performance (carrega imagens menores em celulares) e a experiência do usuário (sem zoom/scroll horizontal) em todos os dispositivos. </p>
+<hr>
+<h2>Exemplo com as nossas imagens</h2>
+<h3>O objectivo de criarmos as 3 imagens é tornar a visibilidade delas em vários dispositivos, responsividade.</h3>
+</body>
+</html>
+
+
+

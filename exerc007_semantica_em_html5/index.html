@@ -1,0 +1,82 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Semântica na HTML5 é importante</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Semântica na HTML5 é importante?</h1>
+    <hr>
+    <p>Sim, a semântica em HTML5 é extremamente importante; ela dá significado ao conteúdo, melhorando a acessibilidade (para leitores de tela), a optimização para buscadores (SEO) e a legibilidade do código para desenvolvedores, substituindo o uso excessivo de &lt;div&gt; por tags mais descritivas como &lt;header&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;section&gt; e &lt;footer&gt;. </p>
+
+    <h2>Por que é importante?</h2>
+
+<ul><li>Para Máquinas (Buscadores e Navegadores):</li>
+<ul><li>SEO (Otimização para Motores de Busca): Mecanismos de busca como o Google entendem melhor a estrutura e a hierarquia do conteúdo, o que pode melhorar o ranqueamento da página nos resultados de pesquisa.</li>
+<li>Processamento: Navegadores e outras engines podem interpretar a função de cada parte (cabeçalho, navegação, rodapé) de forma mais eficiente.</li></ul>
+<li>Para Humanos (Desenvolvedores e Usuários):</li>
+<ul><li>Legibilidade: O código se torna mais limpo, intuitivo e fácil de entender para outros desenvolvedores.</li>
+<li>Manutenção: Facilita a manutenção e a refatoração do projeto a longo prazo.</li></ul>
+<li>Para Acessibilidade:</li>
+<ul><li>Leitores de Tela: Usuários com deficiência visual utilizam leitores de tela que dependem de tags semânticas para identificar e navegar corretamente pela página (cabeçalhos, seções, links).</li>
+<li>Inclusão: Cria uma experiência mais inclusiva e funcional para todos os usuários.</li></ul></ul>
+
+<h2>Exemplos de Tags Semânticas (HTML5):</h2>
+<ul><li>header: Para o cabeçalho da página ou secção.</li>
+<li>nav: Para links de navegação.</li>
+<li>main: Para o conteúdo principal e único da página.</li>
+<li>article: Para conteúdo independente (um post de blog, um comentário).</li>
+<li>section: Para agrupar conteúdo temático.</li>
+<li>aside: Para conteúdo lateral ou relacionado.</li>
+<li>footer: Para o rodapé da página ou secção.</li></ul>
+<p>Em resumo, usar semântica é uma prática fundamental no desenvolvimento web moderno, não apenas uma recomendação, mas uma necessidade para criar sites robustos, acessíveis e bem-posicionados. </p>
+
+<p>Na semântica do HTML4 não existiam as tags lang, header, nav, main, article,section, aside, footer entre outras que passaram a existir no HTML5. Para incluir cor, poderíamos utilizar o bgcolor </p>
+<hr>
+<h2>Tags obsoletas em HTML</h2>
+
+<p>Tags obsoletas em HTML são elementos antigos que não são mais recomendados no HTML5, como &lt;font&gt;, &lt;center&gt;, &lt;s&gt;, &lt;strike&gt;, &lt;dir&gt;, &lt;acronym&gt;, &lt;frame&gt;, &lt;frameset&gt; e &lt;applet&gt;, devendo ser substituídas por alternativas modernas, principalmente usando CSS para estilização (como font-family, color, text-align) e tags semânticas como &lt;strong>, &lt;em&gt;, &lt;del&gt;, &lt;ul&gt;, &lt;abbr&gt;, ou &lt;iframe&gt;/divs para layout, garantindo melhor acessibilidade e compatibilidade.</p> 
+
+<h3>Exemplos de Tags Obsoletas e Suas Alternativas</h3>
+<ul><li>&lt;font&gt;: Para cor, tamanho e tipo de fonte.</li>
+<ul><li>Alternativa: CSS (color, font-size, font-family).</li></ul>
+<li>&lt;center&gt;: Para centralizar conteúdo.</li>
+<ul><li>Alternativa: CSS (text-align: center; em um div ou p).</ul>
+<li>&lt;s&gt; / &lt;strike&gt;: Para texto tachado (riscado).</li>
+<ul><li>Alternativa: CSS ou &lt;del&gt; (para texto excluído) ou &lt;s&gt; (para conteúdo que não é mais relevante).</li></ul>
+<li>&lt;acronym&gt;: Para siglas.</li>
+<ul><li>Alternativa: &lt;abbr&gt; (para abreviações e siglas).</li></ul>
+<li>&lt;big&gt; / &lt;small&gt;: Para aumentar/diminuir tamanho.</li>
+<ul><li>Alternativa: CSS (font-size).</li></ul>
+<li>&lt;dir&gt;: Para listas de diretório.</li>
+<ul><li>Alternativa: &lt;ul&gt; (lista não ordenada) ou &lt;ol&gt; (lista ordenada).</li></ul>
+<li>&lt;frame&gt; / &lt;frameset&gt; / &lt;noframes&gt;: Para layouts de múltiplos frames.</li>
+<ul><li>Alternativa: &lt;iframe&gt;, &lt;div&gt; com CSS (Flexbox/Grid).</li></ul>
+<li>&lt;applet&gt;: Para applets Java.</li>
+<ul><li>Alternativa: &lt;object&gt;, JavaScript, HTML5 Canvas, etc..</li></ul>
+<li>&lt;u&gt;: Para sublinhado.</li>
+<ul><li>Alternativa: CSS (text-decoration: underline;).</li></ul>
+<li>&lt;tt&gt;: Para texto Teletipo (fonte monoespaçada).</li>
+<ul><li>Alternativa: CSS (font-family: monospace;).</li> </ul></ul>
+<h3>Por Que Evitá-las?</h3>
+<ul><li>Acessibilidade: Prejudicam leitores de tela e usabilidade.</li>
+<li>Manutenção: Código difícil de manter e atualizar.</li>
+<li>Compatibilidade: Não garantidas em navegadores modernos, que podem ignorá-las.</li>
+<li>Semântica: Separam a apresentação (CSS) da estrutura (HTML).</li> </ul>
+
+<p>O HRML5 não se foca mais em significado, mas em formas. Por exemplo, se quisermos destacar um endereço:</p>
+
+<p>No HTML4 - Com a tag &lt;u&gt; de sublinhado e obsoleto</p>
+<p>Eu moro na <u>Rua A, Luanda - Angola</u></p>
+
+
+<p>No HTML5</p>
+<p>Eu moro na <address>Rua A, Luanda - Angola</address></p>
+</body>
+</html>
+
+
+

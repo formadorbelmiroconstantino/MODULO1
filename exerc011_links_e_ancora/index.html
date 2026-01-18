@@ -1,0 +1,41 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Links e Âncoras em HTML5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Links e Âncoras em HTML5</h1>
+    <hr>
+    <p>Em HTML5, links são criados com a tag &lt;a&gt; (âncora), usando o atributo href para definir o destino (URL, página interna ou seção) e o texto visível entre as tags &lt;a&gt; e &lt;/a&gt;. Âncoras permitem saltar para seções específicas na mesma página (links internos) ao definir um id no elemento de destino e referenciá-lo com #id no href, facilitando a navegação em páginas longas.</p>
+<hr>
+    <h2>1. Links Externos e Internos (Outros Arquivos)</h2>
+<ul>
+    <li>Sintaxe: &lt;a href="destino"&gt;Texto do Link&lt;/a&gt;.</li>
+    <li>href: Contém o endereço web (URL) ou o caminho para outro arquivo HTML do seu site.</li>
+    <li>Exemplo (Link Externo): <a href="https://www.google.com" target="_blank" rel="external">Visite o Google</a>.</li>
+    <li>Exemplo (Link Interno - Outra Página): <a href="sobre.html" rel="next">Sobre Nós</a>.</li> 
+</ul>
+<hr>
+<h2>2. Links para Seções na Mesma Página (Âncoras)</h2>
+<ul><li>Definir a Âncora (Destino): Use um id único no elemento para onde você quer ir.</li>
+<ul><li>&lt;h2 id="introducao"&gt;Introdução&lt;/h2&gt;.</li></ul>
+<li>Criar o Link: Use # seguido do id no href.
+<ul><li>&lt;a href="#introducao"&gt;Ir para a Introdução&lt;/a&gt;. </li></ul></li></ul>
+<hr>
+<h2>Mais sobre Links Internos</h2>
+<p>Veja as nossas novidades clicando em nossa <a href="noticias/noticias.html" rel="next">página de notícias</a>.</p>
+<hr>
+<h2>Links Para Download - Dependendo do navegador, o download do PDF pode falhar</h2>
+<ul>
+    <li><a href="livro/html-css-javascript-php.pdf" download="html-css-javascript-php.pdf" type="application/pdf">Baixar o material PDF</a></li>
+    <li><a href="livro/html-css-javascript-php.zip" download="html-css-javascript-php.zip" type="application/zip">Baixar o material em ZIP</a></li>
+</ul>
+</body>
+</html>
+
+
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Incorporando Vídeos em Sites HTML5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Incorporando Vídeos em Sites HTML5</h1>
+    <hr>
+    <p>Para incorporar vídeos em HTML5, use a tag &lt;video&gt; com o atributo controls e forneça a fonte do vídeo (e outras opções) usando a tag &lt;source&gt; dentro dela, suportando múltiplos formatos (MP4, WebM, Ogg) para compatibilidade, ou use o código &lt;iframe&gt; fornecido por plataformas como o YouTube para incorporar vídeos externos.</p>
+<hr>
+ <p><b>Obs.:</b> Tenha muito cuidado com os direitos autoriais. Isso para mídias (imagens, vídeos e áudios - músicas), textos, etc.</p>
+ <p>Crie uma subpasta com o nome de video dentro da pasta midia e adicione um vídeo.</p>
+<h2>Usando a Tag &lt;video&gt; (Vídeos Locais)</h2>
+<ol><li>Estrutura Básica</li>
+    <video width="320" height="240" controls>
+  <source src="meuvideo.mp4" type="video/mp4">
+  <source src="meuvideo.ogg" type="video/ogg">
+  Seu navegador não suporta o elemento de vídeo.
+</video>
+<li>controls: Adiciona os controles de reprodução (play, volume, etc.).</li>
+<li>width e height: Definem o tamanho do player.</li>
+<li>&lt;source&gt;: Define os arquivos de vídeo. Use diferentes formatos para garantir compatibilidade entre navegadores (MP4 é o mais comum). </li>
+</ol>
+ 
+<h2>Usando &lt;iframe&gt; (Vídeos Externos - YouTube, Vimeo)</h2>
+<ol><li>Obtenha o Código de Incorporação: No YouTube, clique em "Compartilhar" e depois em "Incorporar" para copiar o código &lt;iframe&gt;.</li>
+<li>Cole no HTML: Insira esse código directamente no seu HTML, geralmente dentro de um &lt;div&gt;.</li></ol>
+
+<h3>Atributos Úteis para a Tag &lt;video&gt;</h3>
+<ul><li>autoplay: Inicia o vídeo automaticamente (pode precisar de muted para funcionar em alguns navegadores).</li>
+<li>loop: Repete o vídeo continuamente.</li>
+<li>muted: Define o vídeo como mudo por padrão.</li>
+<li>poster: Define uma imagem de capa para o vídeo antes da reprodução.</li></ul> 
+<p>A escolha entre vídeo local (&lt;video&gt;) e externo (&lt;iframe&gt;) depende de onde o vídeo está hospedado, mas ambos são métodos padrão em HTML5 para adicionar conteúdo multimídia.</p> 
+
+<p>Tal como fizemos menção quando trabalhamos com imagens, de igual modo, devemos trabalhar com vários formatos de vídeos porque os navegadores podem não funcionar com determinado formato. Portanto, sempre coleque todos os formatos no site e o navegador assim que pegar o primeiro, não vai exibir os demais.</p>
+
+<p>Vídeo hospedado localmente</p>
+<p>Esse vídeo está hospedado no meu servidor - Incorporação de Forma Simples</p>
+<video controls width="800px" height="600px" src="midia/video/4 NonBlondes-What's-Up-(Official-Music-Video).webm"></video>
+<p>Esse vídeo está hospedado no meu servidor - Incorporação Recomendada</p>
+  <!-- poster="imagens/capa.jpg" serve para add imagem de capa do vídeo -->
+<video width="500" poster="imagens/capa.jpg" controls>
+      <!--1º Tenta carregar esse, se nao for compativel, --> 
+    <source src="midia/video/4-NonBlondes-What.mp4"  type="video/mp4">
+     <!--2º Tenta carregar esse, se nao for compativel, --> 
+    <source src="midia/video/4 NonBlondes-What's-Up-(Official-Music-Video).webm" type="video/webm">
+     <!--3º Tenta carregar esse, se nao for compativel, --> 
+     <source src="midia/video/4 NonBlondes-What's-Up-(Official-Music-Video).webm" type="video/webm">´
+      <!--3º Tenta carregar esse, se nao for compativel, --> 
+      <source src="midia/video/4 NonBlondes-What's-Up-(Official-Music-Video).ogv" type="video/ogg">
+       <!--Exibe essa mensagem ao user --> 
+      <p>O seu navegador não tem compatibilidade com reprodução de vídeos.</p>
+
+      <p><b>Obs.:</b>O vídeo com menor capacidade que temos é o de 41.927KB</p>
+      <p>Se o site tiver 1000 acessos normais/dia, multiplicando por 42 (valor arredondado), teríamos 42.000 MB, divididos por 1.024, teríamos 41GB de consumo de banda que é muito para o bolso do cliente. Logo, o recomendável é que os vídeos ficam hospedados em locais externos como no Youtube, Vemeo, etc.</p>
+</video>
+</body>
+</html>
+
+
+

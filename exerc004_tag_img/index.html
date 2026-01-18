@@ -1,0 +1,63 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Tag img no HTM5</title> <!--Indica o título do site-->
+</head>
+<body>
+    <h1>Como podemos adicionar imagens no html5?</h1>
+    <p>Para adicionar imagens em HTML5, usa-se principalmente a tag <img> com o atributo src (fonte) para indicar o caminho da imagem, sendo essencial o atributo alt para texto alternativo, e tags mais avançadas como <picture> para imagens responsivas (adaptáveis a diferentes tamanhos de tela). 
+<h3>1. Imagem Simples (Tag <img>)</h3>
+Esta é a forma mais comum de adicionar uma imagem:</p>
+<img src="caminho/para/sua-imagem.jpg" alt="Descrição da Imagem">
+<p>src: Define o caminho (URL) da imagem. Pode ser um caminho local (ex: imagens/foto.png) ou um link externo.
+alt: Texto alternativo, importante para acessibilidade e SEO, descreve a imagem para leitores de tela e quando a imagem não carrega. </p>
+
+<h3>2. Imagem de Fundo (Usando CSS)</h3>
+Para imagens de fundo, o CSS é a melhor abordagem:
+
+body {
+  background-image: url('caminho/para/sua-imagem-fundo.jpg');
+  background-repeat: no-repeat; /* Impede a repetição */
+  background-size: cover; /* Ajusta a imagem ao tamanho do elemento */
+}
+
+Isso aplica a imagem como fundo de um elemento (neste caso, o <body>), não como conteúdo em si, sendo ideal para layouts. 
+3. Imagens Responsivas (Tag <picture> e srcset)
+Para diferentes tamanhos de tela, use <picture> e <source>:
+
+    <picture>
+  <source media="(min-width: 768px)" srcset="imagem-grande.jpg">
+  <source media="(min-width: 480px)" srcset="imagem-media.jpg">
+  <img src="imagem-pequena.jpg" alt="Imagem responsiva">
+</picture>
+
+<p>Permite carregar diferentes imagens com base no tamanho da tela ou outras condições, otimizando o desempenho. </p>
+<h3>4. Imagens com Link</h3>
+Para transformar uma imagem em um link clicável, envolva a tag <img> com a tag <a>:
+<a href="https://www.seusite.com.br">
+  <img src="icone.png" alt="Visite nosso site">
+</a>
+
+<p><b>Dicas Importantes:</b> <br>
+Organização: Mantenha suas imagens em uma pasta (ex: imagens/) e use caminhos relativos (src="imagens/nome.png"). <br>
+
+Formatos: Use formatos como JPEG para fotos e PNG para transparências, e considere o formato WebP para melhor desempenho. </p>
+    <h1>Adicionando uma Imagem Grande Sem Utilizar o GIMP</h1>
+    <hr>
+    <p>Abaixo, veremos uma imagem que está na mesma pasta da index.html:</p>
+    <h2>Logo HTML5</h2>
+<img src="imagens/html5_full_300.png" alt="Logo HTML5" title="Logo do HTM5">
+<hr>
+<h2>Logo CSS3</h2>
+<img src="imagens/css3_full_a.jpg" alt="Logo do CSS3" title="Logo do CSS3">
+<hr>
+<p>Também podemos carregar imagens externas no nosso site:</p>
+ <h2>Logo do JS</h2>
+<img src="https://bognarjunior.wordpress.com/wp-content/uploads/2018/01/1crcyaithv7aiqh1z93v99q.png" alt="Logo do JS" title="Logo do JS">
+</body>
+</html>
+
+
+

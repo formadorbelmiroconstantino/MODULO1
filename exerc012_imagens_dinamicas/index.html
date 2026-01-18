@@ -1,0 +1,30 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Imagens que se Adaptam Sozinhas</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Imagens que se Adaptam Sozinhas</h1>
+    <hr>
+    <p>Imagens que se adaptam sozinhas em HTML5 são chamadas de Imagens Responsivas, usando técnicas como a tag &lt;picture&gt; para diferentes resoluções, o atributo srcset para múltiplos arquivos, ou CSS com max-width: 100%; para redimensionar imagens dentro do layout, garantindo que se ajustem a qualquer tamanho de tela (desktop, tablet, celular) para melhor experiência do usuário</p>
+<hr>
+<h2>Exemplo com as nossas imagens</h2>
+<h3>O objectivo de criarmos as 3 imagens é tornar a visibilidade delas em vários dispositivos, responsividade.</h3>
+<p>Tente abrir esse site em vários dispositivos. Ou aumente e diminua o tamanho do seu navegador.</p>
+
+<picture style="display: flex; justify-content: center;align-items: center;">
+    <source media="(max-width: 720px)" srcset="imagens/img_p.jpg" type="image/jpg">
+    <source media="(max-width: 1150px)" srcset="imagens/img_m.jpg" type="image/jpg">
+    <img src="imagens/img_g.jpg" alt="Imagem flexível">
+</picture>
+
+<p>Obs.: A ordem será sempre, 1ª img a grnde; 2ª deve estar acima e é a média e acima da média a pequena. A 1ª vai com img e as demais vão com &lt;source media="(min-width: )" srcset="" type="image/extensão"&gt; - sourece:media:type</p>
+</body>
+</html>
+
+
+

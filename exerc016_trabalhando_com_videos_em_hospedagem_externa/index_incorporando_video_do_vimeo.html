@@ -1,0 +1,62 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Incorporando Vídeos em Sites HTML5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+    <style>
+      table{
+    width: 100%;
+    border-collapse: collapse; /*Deixar uma border simple*/
+}
+
+th{
+    background-color: #30D5C8 ;
+    color: #331f19;
+    padding: 1rem;
+}
+
+td{
+    color: #331f19;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td{
+    text-align: left;
+    background-color: #331f19;
+    color: #F4F0EA;
+}
+    </style>
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+</head>
+<body>
+    <h1>Incorporando Vídeos do Vimeo no Sites HTML5</h1>
+    <hr>
+
+<p>Para incorporar vídeos do Vimeo em HTML5, você usa o código &lt;iframe&gt; gerado pelo Vimeo, que é responsivo por padrão, copiando-o da página de compartilhamento do vídeo (botão "Compartilhar" > "Embed") e colando-o no seu código HTML, permitindo personalização de tamanho, reprodução (autoplay, mute) e privacidade através das configurações do Vimeo.</p>
+
+<h3>Passos para Incorporar um Vídeo do Vimeo:</h3>
+<ol><li>Acesse o Vídeo no Vimeo: Abra o vídeo que deseja incorporar no seu site.</li>
+<li>Clique em Compartilhar: No canto superior direito da página do vídeo, clique no botão "Compartilhar" (ícone de seta).</li>
+<li>Selecione "Incorporar" (Embed): No menu que aparecer, escolha a opção "Incorporar".</li>
+<li>Copie o Código: Uma janela modal exibirá o código HTML (geralmente um &lt;iframe&gt;). Clique em "Copiar código de incorporação".</li>
+<li>Cole no seu HTML: Cole esse código no editor HTML do seu site, na página onde o vídeo deve aparecer. </li></ol>
+<h3>Personalização (Opcional):</h3>
+<ul><li>Tamanho: No modal de incorporação, você pode mudar de "Responsivo" para "Fixo" para definir pixels específicos (largura e altura) para o player.</li>
+<li>Controles de Reprodução: Na seção "Reprodução", você pode ativar "Reprodução automática", "Silenciar" e "Repetir" (Loop).</li>
+<li>Privacidade: Nas configurações do vídeo no Vimeo, você pode definir para quais domínios o vídeo pode ser incorporado, limitando a visibilidade (útil para planos pagos). </li></ul>
+
+<h4>Código HTML (Exemplo):</h4>
+
+<iframe src="https://player.vimeo.com/video/154268534?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Ryan Kasprzak Choreography Reel (2016)"></iframe>
+ 
+<p>Se quiser traba com vídeos que os utilizadores para terem acesso deverão fazer a inscrição, recomendamos o Vimeo. </p>
+</body>
+</html>
+
+
+

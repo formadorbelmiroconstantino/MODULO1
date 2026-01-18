@@ -1,0 +1,60 @@
+<!DOCTYPE html> <!--Indica que estamos a trabalhar com o HTML5-->
+<html lang="pt-br"> <!--Indica a lingua do site-->
+<head>
+    <meta charset="UTF-8"> <!--Indica que estamos a utilizar o padrao de caracrteres que aceita acentuações, sedilhas, etc.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Indica que o nosso site vai ocupar 100% da tela do dispositov para garantir a responsividade-->
+    <title>Favicon no HTM5</title> <!--Indica o título do site-->
+
+    <link rel="shortcut icon" href="imagens/favico.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>O que é Favicon?</h1>
+    <hr>
+    <p>Favicon (de "favorite icon") é aquele pequeno ícone que aparece na aba do navegador, ao lado do título da página, em listas de favoritos, histórico e até atalhos de celular, servindo como uma miniatura visual da marca ou site para identificação rápida e reforço da identidade visual online, melhorando a experiência do usuário. </p>
+    
+    <h3>Onde você o encontra:</h3>
+<ul><li>Abas do navegador: Ao lado do título da página.</li>
+<li></li>Favoritos (Bookmarks): Na lista de sites salvos.</li>
+<li></li>Histórico de navegação: Identificando sites visitados.</li>
+<li></li>Atalhos em dispositivos móveis: Ao adicionar um site à tela inicial.</li> </ul>
+<h3>Funções e importância:</h3>
+<ul><li>Identificação: Ajuda os usuários a encontrar e diferenciar sites rapidamente entre muitas abas abertas.</li>
+<li>IMarca: Reforça a identidade visual da empresa ou marca, mesmo em tamanhos minúsculos.</li>
+<li>Credibilidade: Um site com favicon parece mais profissional e completo; a ausência pode dar a impressão de inacabado.</li>
+<li>ISEO: Pode influenciar positivamente o ranqueamento e a taxa de cliques, pois facilita o reconhecimento do site.</li></ul> 
+<h3>Características:</h3>
+<ul><li>Geralmente é uma imagem pequena e quadrada (como 16x16 pixels).</li>
+<li></li>Pode ser o logotipo, iniciais ou outro elemento gráfico da marca.</li>
+<li></li>Formatos comuns incluem .ico, .png, .svg.</li> </ul>
+<hr>
+<h2>Como adicionar o favicon no html?</h2>
+
+<p>Para adicionar um favicon no HTML, você insere uma tag <link> dentro da seção <head> do seu arquivo HTML, especificando o caminho para o arquivo do ícone (geralmente .ico, mas PNG e outros formatos funcionam) com rel="icon" e href="caminho/para/favicon.png". É crucial que o arquivo esteja no local correcto e você pode precisar limpar o cache do navegador após a implementação para vê-lo, como mostrado em <a href="https://www.youtube.com/watch?v=SCR4dWtAYE8" target="_blank">tutoriais de HTML e favicons</a>. </p>
+
+    <!-- A tag favicon é adicionada aqui, dentro do <head> -->
+    <link rel="icon" href="caminho/para/seu/favicon.png" type="image/png">
+    <!-- Ou para arquivos .ico, que é mais tradicional -->
+    <!-- <link rel="shortcut icon" href="caminho/para/seu/favicon.ico" type="image/x-icon"> -->
+
+
+    <h3>Passos Detalhados:</h3>
+<ol><li>Crie ou Obtenha seu Favicon:</li>
+<ol><li>Use uma imagem quadrada (ex: 32x32 pixels).</li>
+<li>Converta-a para o formato .ico ou use .png, que são bem suportados.</li>
+<li>Sites como favicon.io podem ajudar a gerar um favicon a partir de uma imagem ou texto.</li></ol>
+<li>Posicione o Arquivo:</li>
+<ol><li>Coloque o arquivo favicon.png (ou .ico) na raiz do seu site (a pasta public_html ou similar) ou dentro de uma subpasta, como images/,.</li></ol>
+<li>Adicione a Tag no HTML:</li>
+<ol><li>Abra seu arquivo HTML (geralmente index.html).</li>
+<li>Dentro da tag <head>, adicione a linha <link rel="icon" href="caminho/para/seu/favicon.png" type="image/png">.</li>
+<li>Ajuste o href para o caminho correto do seu arquivo (ex: href="favicon.ico" se estiver na raiz, ou href="images/meuicone.png" se estiver em uma pasta images).</li></ol>
+<li>Verifique e Limpe o Cache:</li>
+<ol><li>Salve o arquivo e carregue a página no navegador. Se não aparecer, limpe o cache do navegador (geralmente Ctrl+F5 ou Cmd+Shift+R) e tente novamente, pois o navegador pode ter uma versão antiga em cache, dizem tutoriais de YouTube. </li></ol> 
+</ol> 
+
+<p>Se não tiver uma logo para converter em favi, pode baixar um modelo pelo site <a href="https://www.iconarchive.com/" target="_blank">Icon Arquive</a>, mas escolha o formato ico ou você também pode criar o seu favicon nos sites <a href="https://www.favicon.cc/" target="_blank">favicon.cc</a> ou <a href="https://favicon.io/favicon-generator/" target="_blank">favicon.io</a></p>
+</body>
+</html>
+
+
+

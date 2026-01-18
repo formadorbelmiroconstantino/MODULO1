@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Inline</title>
+</head>
+
+<!-- style="background-color: aquamarine; font-family: Arial, Helvetica, sans-serif; atribuimos uma cor, um tipo de letra e o tamanho de 20px em toda a página -->
+<body style="background-color: aquamarine; font-family: Arial, Helvetica, sans-serif; font-size: 20px;">
+    <h1 style="font-size: 2em;">CSS Inline</h1>
+<!-- style="text-align: justify;" para justificar o conteúdo font-size: 0.7em; tamanho das letras relativos aos 20px que definimos no body -->
+    <p style="text-align: justify;font-size: 0.7em;"> CSS inline é aplicar estilos directamente na tag HTML usando o atributo style (ex: &lt;p style="color: red;"&gt;Texto&lt;/p&gt;), ideal para ajustes rápidos e únicos, mas não recomendado para projectos grandes por dificultar a manutenção; ele sobrescreve outros estilos e é útil para casos específicos como emails ou testes rápidos, mas polui o código.</p>
+
+   <h2 style="font-size: 1.7em;">Como funciona</h2>
+<ul><li>Atributo style: Insere-se o atributo style na tag de abertura do elemento HTML.</li>
+<li>Propriedades e Valores: Dentro das aspas do style, você define pares de propriedade-valor CSS, separados por ponto e vírgula (ex: color: blue; font-size: 16px;).</li>
+<li>Sem selectores: Não usa seletores (como classes ou IDs) nem chaves {}.</li></ul> 
+<hr>
+<p>Exemplos</p>
+<!-- style="color: red;" atribuimos a cor vermelha ao conteúdo -->
+<p style="color: red;">Este parágrafo é vermelho.</p>
+<div style="background-color: #f0f0f0; padding: 10px;">Caixa estilizada.</div> 
+
+<p><font color="red">Texte de cor de forma errada e com tags depreciadas no HTML5</font></p>
+<hr>
+<h2 style="font-size: 1.7em;">Quando usar (e quando não usar)</h2>
+<ul><li>Use para: Testes rápidos, correcções pontuais, estilos únicos em emails (email marketing) ou quando não há acesso a arquivos CSS externos.</li>
+<li>Evite para: Projectos maiores, pois torna o código desorganizado e difícil de manter, quebrando o princípio de separação de conteúdo e estilo.</li></ul> 
+
+<hr>
+
+<h1 style="color: blue;">Capítulo 1</h1>
+<h2 style="font-size: 1.7em;">Capítulo 1.1</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, nesciunt voluptatem cumque illo deleniti vitae, non nisi, iure possimus optio perferendis doloribus expedita minima? Quos velit sunt beatae veritatis architecto.</p>
+
+<h2 style="font-size: 1.7em;">Capítulo 1.2</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur exercitationem autem, dicta quibusdam quisquam, nostrum, ullam fugiat odit accusantium magnam maxime aliquid non obcaecati deserunt error. Recusandae praesentium officiis tenetur.</p>
+
+<h1 style="color: blue;">Capítulo 2</h1>
+<h2 style="font-size: 1.7em;">Capítulo 2.1</h2>
+<p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, nesciunt voluptatem cumque illo deleniti vitae, non nisi, iure possimus optio perferendis doloribus expedita minima? Quos velit sunt beatae veritatis architecto.</p>
+
+<h2 style="font-size: 1.7em;">Capítulo 2.2</h2>
+<p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur exercitationem autem, dicta quibusdam quisquam, nostrum, ullam fugiat odit accusantium magnam maxime aliquid non obcaecati deserunt error. Recusandae praesentium officiis tenetur.</p>
+
+<p style="text-align: justify;"><strong>Para termos os capítulos 1 e 2 da mesma cor, tivemos de utilizar o css em cada uma das tags &lth1& aqui gt. Se tivermos tantos h1, teríamso de aplicar os estilos em todos eles embora não seja recomendada a utilização de muitos h1. Além disso, estamos a misturar html com css, algo não recomendado.</strong></p>
+</body>
+</html>
